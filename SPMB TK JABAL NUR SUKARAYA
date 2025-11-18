@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Online TK Jabal Nur</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            background: #fff;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .logo img {
+            width: 180px;
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 7px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            width: 100%;
+            background: #ff6f00;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #e86400;
+        }
+        .contact-box {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+            border: 1px solid #ffeeba;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="LOGO TK JBN NEW .ok.jpg" alt="Logo TK JBN">
+    </div>
+
+    <h2>Pendaftaran Online TK Jabal Nur</h2>
+
+    <form>
+        <label>Nama Lengkap Anak</label>
+        <input type="text" required>
+
+        <label>Jenis Kelamin</label>
+        <select required>
+            <option value="">-- Pilih --</option>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+        </select>
+
+        <label>Tanggal Lahir</label>
+        <input type="date" required>
+
+        <label>Alamat Lengkap</label>
+        <textarea rows="3" required></textarea>
+
+        <label>Nama Orang Tua / Wali</label>
+        <input type="text" required>
+
+        <label>No. WA Orang Tua</label>
+        <input type="text" required>
+
+        <label>Sekolah Asal (jika ada)</label>
+        <input type="text">
+
+        <button type="submit">Kirim Pendaftaran</button>
+    </form>
+
+    <div class="contact-box">
+        <b>📞 Kontak Pendaftaran:</b><br>
+        • WA 1: <b>081380099187</b><br>
+        • WA 2: <b>082128976322</b><br><br>
+
+        <b>📧 Pengumpulan berkas:</b><br>
+        <b>rusd0579@gmail.com</b>
+    </div>
+
+    <div class="footer">
+        © 2025 TK Jabal Nur – Sahabat Anak
+    </div>
+
+</div>
+
+</body>
+</html>
